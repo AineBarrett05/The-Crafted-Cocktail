@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="The Crafted Cocktail offers signature drinks, cocktail inspiration, and a stylish cocktail experience.">
+    <meta name="keywords" content="cocktails, drinks, cocktail menu, luxury bar">
+    <title>The Crafted Cocktail | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>The Crafted Cocktail</h1>
+        <p>Stylish drinks. Fresh flavours. Memorable moments.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Our Atmosphere</h2>
+
+            <div class="carousel-container">
+                <img id="carousel-image" src="images/bar.jpg" alt="Luxury cocktail bar">
+
+                <div class="carousel-text">
+                    <h3>Elegant Evenings</h3>
+                    <p>Experience the atmosphere of a modern cocktail bar.</p>
+                </div>
+            </div>
+
+            <p>
+                Welcome to The Crafted Cocktail, a modern space for cocktail lovers who enjoy elegant drinks,
+                creative flavours, and a premium bar experience.
+            </p>
+
+            <p>
+                <a href="menu.html">View Our Menu</a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Featured Cocktails</h2>
+
+            <h3>Berry Bliss Martini</h3>
+            <img src="images/berry.jpg" alt="Berry cocktail" width="300">
+            <p>A refreshing mix of berries and citrus.</p>
+
+            <h3>Golden Sunset</h3>
+            <img src="images/sunset.jpg" alt="Sunset cocktail" width="300">
+            <p>A tropical blend with orange and pineapple.</p>
+
+            <h3>Minted Mojito</h3>
+            <img src="images/mojito.jpg" alt="Mojito cocktail" width="300">
+            <p>A crisp classic with lime and mint.</p>
+        </section>
+
+        <section>
+            <h2>The Art of Mixology</h2>
+
+            <p>
+                Watch our bartenders craft cocktails with precision and style.
+            </p>
+
+            <iframe
+                width="100%"
+                height="400"
+                src="https://www.youtube.com/embed/y_C8gt6h4Mc?autoplay=1&mute=1&loop=1&playlist=y_C8gt6h4Mc"
+                title="Cocktail Making Video"
+                frameborder="0"
+                allow="autoplay"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="api-section">
+            <h2>Discover a Random Cocktail</h2>
+
+            <p>Click below to explore a new cocktail.</p>
+
+            <button class="api-button" onclick="getRandomCocktail()">
+                Show a Random Cocktail
+            </button>
+
+            <div id="api-cocktail" class="api-card">
+                <h3 id="api-name">Random Cocktail</h3>
+                <img id="api-image" src="" alt="Cocktail image">
+                <p id="api-category"></p>
+                <p id="api-glass"></p>
+                <p id="api-instructions"></p>
+            </div>
+        </section>
+
+        <section class="cocktail-day-section">
+            <h2>Cocktail of the Day</h2>
+
+            <img id="daily-image" src="images/berry.jpg" alt="Featured cocktail of the day" class="cocktail-day-image">
+
+            <p id="daily-cocktail">
+                Click the button below to discover today’s featured drink.
+            </p>
+
+            <button onclick="showCocktail()">Reveal Today’s Cocktail</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Crafted Cocktail</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
